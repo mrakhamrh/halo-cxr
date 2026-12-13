@@ -1,0 +1,104 @@
+{
+  "img_size": 224,
+  "n_views": 2,
+  "aug_rotate": 15.0,
+  "aug_hflip": 0.5,
+  "aug_scale": [
+    1.0,
+    1.0
+  ],
+  "batch_size": 16,
+  "num_workers": 4,
+  "backbone": "raddino",
+  "pretrained": true,
+  "head": "pool",
+  "head_dropout": 0.3,
+  "backbone_drop": 0.0,
+  "proj_dim": 128,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_targets": null,
+  "train_norms": true,
+  "lr_backbone": 0.0002,
+  "lr_head": 0.0005,
+  "weight_decay": 0.01,
+  "warmup_epochs": 1.0,
+  "epochs": 25,
+  "patience": 5,
+  "grad_clip": 1.0,
+  "amp": false,
+  "ce_weight": 1.0,
+  "logit_adjust_tau": 1.0,
+  "con_weight": 0.5,
+  "con_type": "hibacon",
+  "con_tau": 0.1,
+  "hier_beta": 0.5,
+  "class_balanced": true,
+  "prototypes": true,
+  "anat_weight": 1.0,
+  "seg_weight": 0.2,
+  "mask_dilate_px": 9,
+  "mc_samples": 30,
+  "mc_scope": "head",
+  "xai_n": 600,
+  "faith_n": 200,
+  "embed_n": 3000,
+  "name": "halo",
+  "tier": "P0",
+  "desc": "PROPOSED: RAD-DINO+LoRA, attention-pool head, LA-CE + HiBaCon + lung-anchored prior",
+  "dataset": "kermany",
+  "classes": [
+    "Bacterial",
+    "Viral",
+    "Normal"
+  ],
+  "parents": [
+    1,
+    1,
+    0
+  ],
+  "normal_idx": 2,
+  "seed": 0,
+  "max_train_samples": null,
+  "max_eval_samples": null,
+  "data_split": {
+    "split_mode": "grouped",
+    "patient_overlap": 0,
+    "counts": {
+      "train": {
+        "Bacterial": 1946,
+        "Normal": 1108,
+        "Viral": 1045
+      },
+      "val": {
+        "Bacterial": 278,
+        "Normal": 159,
+        "Viral": 149
+      },
+      "test": {
+        "Bacterial": 556,
+        "Normal": 316,
+        "Viral": 299
+      }
+    }
+  },
+  "device": "cuda",
+  "env": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel",
+    "torch": "2.14.1+cu130",
+    "mps_available": false,
+    "cuda_available": true,
+    "time": "2026-12-12 08:57:54",
+    "timm": "1.0.32",
+    "transformers": "5.27.0",
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0",
+    "cv2": "5.1.0",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "cuda_device": "NVIDIA GeForce RTX 3060"
+  }
+}

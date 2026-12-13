@@ -1,0 +1,5 @@
+dataset,exp,silhouette_cosine
+covidqu,xconvit,0.7846868634223938
+covidqu,halo,0.35260704159736633
+kermany,xconvit,0.4467081129550934
+kermany,halo,0.23439903557300568

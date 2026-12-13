@@ -1,0 +1,14 @@
+# Exact versions used for the article (Python 3.12.10, CUDA 13.0, NVIDIA RTX 3060).
+# For the CUDA build of PyTorch use the matching index, e.g.
+#   pip install torch==2.14.1 torchvision --index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1
+timm==1.0.32
+transformers==5.27.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+pandas==3.1.2
+opencv-python-headless==5.1.0
+huggingface_hub
+safetensors
+tabulate

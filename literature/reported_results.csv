@@ -1,0 +1,27 @@
+dataset,method,reported_in,precision,recall,f1,accuracy,ece,uncertainty_score,note
+covidqu,ResNet50,Pinem et al. 2026 (XConViT) Table 5,0.9431,0.9429,0.9431,0.9430,0.0682,0.4837,split not specified; single run
+covidqu,DenseNet121,Pinem et al. 2026 Table 5,0.9390,0.9400,0.9390,0.9408,,,
+covidqu,MobileNet-V3,Pinem et al. 2026 Table 5,0.9393,0.9394,0.9393,0.9392,0.0603,0.3866,
+covidqu,EfficientNet-B0,Pinem et al. 2026 Table 5,0.9375,0.9387,0.9375,0.9376,0.0583,0.3986,
+covidqu,ViT-Small-16,Pinem et al. 2026 Table 5,0.9355,0.9353,0.9350,0.9366,0.0499,0.3648,
+covidqu,ViT-Base-32,Pinem et al. 2026 Table 5,0.9387,0.9388,0.9387,0.9400,0.0503,0.3808,
+covidqu,ViT-Tiny-16,Pinem et al. 2026 Table 5,0.9469,0.9458,0.9456,0.9473,0.0556,0.3952,
+covidqu,Hybrid CNN-ViT,Pinem et al. 2026 Table 5,0.9413,0.9399,0.94,0.9398,0.0522,0.3793,
+covidqu,ViT-Base-16 (Chen et al. 2024),Pinem et al. 2026 Table 5,0.9438,0.9434,0.9435,0.9434,0.0670,0.3826,
+covidqu,DeiT-Base,Pinem et al. 2026 Table 5,0.9470,0.9465,0.9460,0.9452,0.0497,0.3678,
+covidqu,Ensemble ResNet50+VGG16+VGG19+GLCM (Kuzinkovas & Clement 2023),Pinem et al. 2026 Table 5,0.9465,0.9463,0.9464,0.9468,,,
+covidqu,Pretrained Xception (Madhubala et al. 2021),Pinem et al. 2026 Table 5,0.9269,0.9263,0.9260,0.9275,,,
+covidqu,XConViT,Pinem et al. 2026 Table 5/7,0.9492,0.9487,0.9488,0.9487,0.0426,0.3532,
+kermany,ResNet50,Pinem et al. 2026 Table 6/7,0.8362,0.8343,0.8352,0.8446,0.0557,0.5860,split not specified; single run
+kermany,DenseNet121,Pinem et al. 2026 Table 6,0.8308,0.8456,0.8362,0.8410,,,
+kermany,MobileNet-V3,Pinem et al. 2026 Table 6/7,0.8253,0.8290,0.8270,0.8373,0.0632,0.5694,
+kermany,EfficientNet-B0,Pinem et al. 2026 Table 6/7,0.8375,0.8273,0.8312,0.8446,0.0825,0.5700,
+kermany,ViT-Small-16,Pinem et al. 2026 Table 6/7,0.8417,0.8334,0.8362,0.8483,0.0519,0.4801,
+kermany,ViT-Base-32,Pinem et al. 2026 Table 6/7,0.8329,0.8415,0.8368,0.8428,0.0480,0.5391,
+kermany,ViT-Tiny-16,Pinem et al. 2026 Table 6/7,0.8403,0.8429,0.8402,0.8446,0.0591,0.5523,
+kermany,Hybrid CNN-ViT,Pinem et al. 2026 Table 6/7,0.8519,0.8430,0.8462,0.8444,0.0591,0.5523,
+kermany,ViT-Base-16 (Chen et al. 2024),Pinem et al. 2026 Table 6/7,0.8264,0.7902,0.7934,0.8245,0.0869,0.6044,
+kermany,DeiT-Base,Pinem et al. 2026 Table 6/7,0.8390,0.8329,0.8350,0.8464,0.0755,0.5672,
+kermany,Pretrained Xception (Madhubala et al. 2021),Pinem et al. 2026 Table 6,0.8380,0.8110,0.8160,0.8395,,,
+kermany,XConViT,Pinem et al. 2026 Table 6/7,0.8733,0.8739,0.8736,0.8739,0.0793,0.4227,
+kermany,CBAM-DenseNet121 (arXiv 2604.12305),that paper,,,,0.8429,,,mean of 3 seeds (std 0.0114); Kermany 3-class

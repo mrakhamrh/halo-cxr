@@ -1,0 +1,13 @@
+{
+  "n_train": 5232,
+  "n_test": 624,
+  "shared_ids": 170,
+  "test_images_with_shared_id": 320,
+  "same_label_pct": 0.0,
+  "median_rank": 1679.5,
+  "top5_pct": 0.0,
+  "top1_pct": 0.0,
+  "chance_median_rank": 2616.0,
+  "chance_top5_pct": 0.095565749235474,
+  "verdict": "probably re-used numbers (no clear leak)"
+}

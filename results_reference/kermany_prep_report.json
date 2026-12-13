@@ -1,0 +1,47 @@
+{
+  "n_images": 5856,
+  "split_mode": "grouped",
+  "official_train_test_patient_overlap": 170,
+  "overlap_examples": [
+    "person1",
+    "person10",
+    "person100",
+    "person101",
+    "person102",
+    "person103",
+    "person104",
+    "person108",
+    "person109",
+    "person11",
+    "person110",
+    "person111",
+    "person112",
+    "person113",
+    "person114",
+    "person117",
+    "person118",
+    "person119",
+    "person120",
+    "person122"
+  ],
+  "patient_overlap_train_val": 0,
+  "patient_overlap_train_test": 0,
+  "size": 256,
+  "counts": {
+    "train": {
+      "Bacterial": 1946,
+      "Normal": 1108,
+      "Viral": 1045
+    },
+    "val": {
+      "Bacterial": 278,
+      "Normal": 159,
+      "Viral": 149
+    },
+    "test": {
+      "Bacterial": 556,
+      "Normal": 316,
+      "Viral": 299
+    }
+  }
+}
